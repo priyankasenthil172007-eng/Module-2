@@ -1,6 +1,6 @@
 # Built-in Functions -Binary Conversion Using Built-in Functions in Python
-## NAME: MONISHA P
-## REF NO: 25018486
+## NAME: PRIYANKA S
+## REGISTER NO: 212225050040
 ## 🎯 Aim
 To write a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
 
