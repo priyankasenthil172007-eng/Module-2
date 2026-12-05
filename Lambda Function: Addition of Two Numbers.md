@@ -1,6 +1,6 @@
 # Lambda Function in Python: Addition of Two Numbers
-## NAME: MONISHA P
-## REF NO: 25018486
+## NAME: PRIYANKA S
+## REGISTER NO: 212225050040
 ## 🎯 Aim
 To write a Python program that defines a **lambda function** which takes two arguments `a` and `b`, and returns their sum.
 
