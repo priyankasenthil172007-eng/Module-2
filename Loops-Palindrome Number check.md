@@ -1,6 +1,6 @@
 ## Loops in Python: Palindrome Number Checker
-## NAME: MONISHA P
-## REF NO: 25018486
+## NAME: PRIYANKA S
+## REGISTER NO: 212225050040
 ## 🎯 Aim
 To write a Python program that checks whether a given number is a **palindrome** using loops.
 
